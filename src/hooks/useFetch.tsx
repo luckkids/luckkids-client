@@ -4,9 +4,9 @@ import { StorageKeys } from './storage/keys';
 import useAsyncStorage from './storage/useAsyncStorage';
 import { IResponse, IStringDictionary } from '../types/recoil/types.recoil';
 import { RecoilToken } from '@recoil/recoil.token';
+import { API_BASE_URL } from '../apis/API';
 
 // let isRefreshing = false;
-const host = 'https://api-luckkids.kro.kr/api/v1';
 const STATUS = {
   SUCCESS: 200,
   CREATED: 201,
@@ -57,7 +57,7 @@ export const useFetch = (args: {
           }
 
           const rtnData = await fetch(
-            host + (changeUrl ? changeUrl : args.url),
+            API_BASE_URL + (changeUrl ? changeUrl : args.url),
             requestOptions,
           );
           // console.log('rtnData ====>', rtnData);
@@ -129,7 +129,7 @@ export const useFetch = (args: {
   const reIsueedAccessToken = async (refreshToken: string) => {
     try {
       const rtnData: IResponse = await fetch(
-        host + (switchUrl ? switchUrl : args.url),
+        API_BASE_URL + (switchUrl ? switchUrl : args.url),
         {
           method: args.method,
           headers: {

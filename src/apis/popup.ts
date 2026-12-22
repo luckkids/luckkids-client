@@ -33,7 +33,7 @@ export const getPopup = async (): Promise<GetPopupResponse> => {
     label: '개운법 테스트 OPEN!',
     title: '내 운이 트이는 방법은?',
     description: '운이 트이는, 나만의 개운법(開運法)을\n지금 확인해보세요!',
-    imageUrl: 'https://api-luckkids.kro.kr/api/v1/images/popup-test-sun.png', // 테스트용 이미지 URL (실제 이미지 URL로 변경 필요)
+    imageUrl: 'https://api.luckkids.co.kr/api/v1/images/popup-test-sun.png', // 테스트용 이미지 URL (실제 이미지 URL로 변경 필요)
     buttons: [
       {
         bgColor: 'LUCK_GREEN',
